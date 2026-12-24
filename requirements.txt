@@ -1,0 +1,7 @@
+numpy
+scipy
+pillow
+skia-python
+soundfile
+kokoro-onnx
+pytest

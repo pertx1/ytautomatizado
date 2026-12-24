@@ -547,7 +547,7 @@ def s7_6(c, u, d):
 def cum(): return [np.cumsum(q["births"])[::10] for q in logs()]
 def s7_7(c, u, d):
     V = data()[4]; a, b = cum(); assert int(a[-1]) == V["births_a"] and int(b[-1]) == V["births_b"]; desk(c); Y = sheet(c, u, "Births, all 2,000 years"); k = ez((u - 1.0) / (d - 5.0)); pts = chart(c, 390, Y + 200, 980, 640, np.arange(201) * 10, [(a, BLUE), (b, TALL)], 2000, 350000, k, (0, 100000, 200000, 300000), (0, 1000, 2000))
-    for (x, y), v, q, n in zip(pts, (a, b), (BLUE, TALL), "AB"): text(c, n_(np.interp(k * 200, range(201), v)), x + 28, y + 6, "black", 72, q); text(c, f"World {n}", x + 28, y + 54, "bold", 42, q)
+    for (x, y), v, q, n in zip(pts, (a, b), (BLUE, TALL), "AB"): text(c, n_(np.interp(k * 200, range(201), v)), x + 28, y + 6, "black", 72, q, alpha=ramp(k, .28, .1)); text(c, f"World {n}", x + 28, y + 54, "bold", 42, q, alpha=ramp(k, .28, .1))
 
 
 # ---------------- 8. la milésima ----------------
@@ -690,10 +690,12 @@ def s12_4(c, u, d):
 
 
 FADE = .27
+PUSH = {"s7_6", "s7_7", "s8_7", "s9_3", "s9_5", "s10_3"}   # gráficos quietos: la cámara se acerca despacio
 
 
 def one(c, i, t):
     n, a, b = SCENES[i]; c.save()
+    if n in PUSH: z = 1 + .0045 * (t - a); c.clear(NIGHT); c.translate(VW / 2, VH / 2); c.scale(z, z); c.translate(-VW / 2, -VH / 2)
     title(c, t - a, b - a, int(n[5:])) if n[0] == "t" else globals()[n](c, t - a, b - a); c.restore()
 
 

@@ -50,7 +50,7 @@ python -m tools.contact videos/gravedad out/x.png s6_2@.9 s8_4@.5   # hoja de fo
 
 ## Estado (24/12/2026)
 - Estilo "Living Atlas" aprobado. Voz elegida: `af_heart`.
-- Fase 2: `videos/gravedad`, vídeo completo de 13 min. Guion aprobado, voz grabada y película montada. Falta que lo vea y dé su opinión. No publicar.
+- Fase 2: `videos/gravedad`, vídeo completo de 13 min. **Vídeo y miniatura aprobados.** Sin publicar: hace falta su OK aparte. Faltan título, descripción y etiquetas.
 - `film.py` tiene un plano por frase del guion (`s6_2` = capítulo 6, frase 2). Si cambia una frase, borrar en `out/` los planos posteriores: se mueven los tiempos.
 - Hilo: la gravedad decide cuántos; la suerte influye mucho en quiénes. El control de una milésima lo demuestra.
 - Altura: en la pareja principal no hay gigantes (115 y 116 cm), pero con media gravedad 3 de 10 simulaciones suben a unos 156 cm y con gravedad normal ninguna. No decir que la gravedad no cambia los cuerpos.

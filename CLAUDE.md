@@ -40,11 +40,18 @@ ffmpeg -i out/fase1/video.mp4 -i out/fase1/audio.wav -c:v copy -c:a aac -b:a 256
 ## Mapa
 `sim/` mundo, gemelos y cifras · `render/` atlas, criaturas, texto y render · `audio/` voz y mezcla · `videos/<nombre>/` config, guion, película y miniatura de cada vídeo.
 
+## Vídeo de la gravedad
+```bash
+python -m sim.twins videos/gravedad && python -m sim.story videos/gravedad && python -m sim.extra videos/gravedad   # datos (no están en git)
+python -m tools.guion videos/gravedad && python -m audio.narrate videos/gravedad af_heart   # guion y voz por frases (holds.json = pausas)
+python -m videos.gravedad.mix && python -m videos.gravedad.thumb && python -m render.render videos/gravedad
+python -m tools.contact videos/gravedad out/x.png s6_2@.9 s8_4@.5   # hoja de fotogramas de cada plano
+```
+
 ## Estado (24/12/2026)
 - Estilo "Living Atlas" aprobado. Voz elegida: `af_heart`.
-- Fase 2 en marcha: `videos/gravedad`, vídeo completo de 12 a 15 min con la misma pareja de mundos que la muestra.
-- **Guion escrito, esperando OK. No grabar la voz antes.** Después: voz, `film.py` propio, mezcla, miniatura.
-- Rehacer cifras y guion: `python -m sim.twins videos/gravedad`, `python -m sim.story videos/gravedad`, `python -m tools.guion videos/gravedad`.
+- Fase 2: `videos/gravedad`, vídeo completo de 13 min. Guion aprobado, voz grabada y película montada. Falta que lo vea y dé su opinión. No publicar.
+- `film.py` tiene un plano por frase del guion (`s6_2` = capítulo 6, frase 2). Si cambia una frase, borrar en `out/` los planos posteriores: se mueven los tiempos.
 - Hilo: la gravedad decide cuántos; la suerte influye mucho en quiénes. El control de una milésima lo demuestra.
-- No decir que los animales de B son más altos (115 cm y 116 cm). La mediana de altura engaña: hay dos tipos.
-- Mejoras prometidas: puntos más grandes, cámara que se acerca, animales que caminan y comen, final con animales.
+- Altura: en la pareja principal no hay gigantes (115 y 116 cm), pero con media gravedad 3 de 10 simulaciones suben a unos 156 cm y con gravedad normal ninguna. No decir que la gravedad no cambia los cuerpos.
+- La mediana de altura de todos engaña: hay dos tipos.

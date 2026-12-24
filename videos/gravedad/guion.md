@@ -1,6 +1,6 @@
 # Guion: gravedad a la mitad
 
-1848 palabras en inglés. Primero la traducción; debajo, en cursiva, lo que dirá la voz.
+1887 palabras en inglés. Primero la traducción; debajo, en cursiva, lo que dirá la voz.
 
 ## El gancho
 
@@ -170,9 +170,9 @@ Pero la altura es la misma, y hay un motivo. En este modelo las hojas cuelgan a 
 
 *But their height is the same, and there's a reason. In this model, leaves hang at certain heights, like shelves. Both worlds climbed to the same shelf. Growing a little past it earns you nothing, so they stopped.*
 
-Dos mundos, dos familias distintas, y llegaron a casi los mismos dos cuerpos. La gravedad no cambió la forma de la respuesta.
+Dos mundos, dos familias distintas, y llegaron a casi los mismos dos cuerpos. Al menos en esta pareja. Recuérdalo, porque va a volver.
 
-*Two worlds, two different families, and they arrived at almost the same two bodies. Gravity didn't change the shape of the answer.*
+*Two worlds, two different families, and they arrived at almost the same two bodies. At least in this pair. Keep that in mind, because it will come back.*
 
 ## El recuento
 
@@ -256,9 +256,9 @@ En esta, a los altos les costó: 192 contra 553. Y en esta les fue bien en los d
 
 *Here's one where tall animals struggled: 192 against 553. And here's one where they did well in both: 586 against 1,029.*
 
-En esa última isla, los animales con poca gravedad subieron incluso un estante más, hasta 156 centímetros. Así que los cuerpos más grandes pueden aparecer. Pero no están garantizados.
+En esa última isla, los animales con poca gravedad subieron un estante más, hasta 156 centímetros. Así que miramos nuestras copias del Mundo B, y 2 de las 4 también lo habían hecho. Con gravedad normal no pasó ni una vez en 10 simulaciones. La poca gravedad parece abrir la puerta a cuerpos más grandes. Pero no empuja a nadie a cruzarla.
 
-*On that last island, the low gravity animals even climbed one shelf higher, to 156 centimeters. So bigger bodies can happen. They just aren't guaranteed.*
+*On that last island, the low gravity animals climbed one shelf higher, to 156 centimeters. So we checked our copies of World B, and 2 of the 4 had done it too. With normal gravity, it didn't happen once in 10 runs. Low gravity seems to open the door to bigger bodies. It just doesn't push anyone through.*
 
 ## Girar la rueda
 

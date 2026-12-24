@@ -87,8 +87,8 @@ If you look carefully, there are differences. The tall ones in World B are light
 Si miras con cuidado, hay diferencias. Los altos de World B pesan menos: {kg_b} kilos en vez de {kg_a}. Tienen las patas más finas y el cuello más largo. Están hechos con menos, porque necesitan menos.
 But their height is the same, and there's a reason. In this model, leaves hang at certain heights, like shelves. Both worlds climbed to the same shelf. Growing a little past it earns you nothing, so they stopped.
 Pero la altura es la misma, y hay un motivo. En este modelo las hojas cuelgan a ciertas alturas, como estantes. Los dos mundos subieron al mismo estante. Crecer un poco más no da nada, así que pararon.
-Two worlds, two different families, and they arrived at almost the same two bodies. Gravity didn't change the shape of the answer.
-Dos mundos, dos familias distintas, y llegaron a casi los mismos dos cuerpos. La gravedad no cambió la forma de la respuesta.
+Two worlds, two different families, and they arrived at almost the same two bodies. At least in this pair. Keep that in mind, because it will come back.
+Dos mundos, dos familias distintas, y llegaron a casi los mismos dos cuerpos. Al menos en esta pareja. Recuérdalo, porque va a volver.
 
 # 7. The count | El recuento
 So what did it change? Let's count.
@@ -133,8 +133,8 @@ On all five, half gravity ended with more animals. And on all five, it ended wit
 En las cinco, con media gravedad hubo más animales al final. Y en las cinco hubo más altos.
 Here's one where tall animals struggled: {g26_a} against {g26_b}. And here's one where they did well in both: {g28_a} against {g28_b}.
 En esta, a los altos les costó: {g26_a} contra {g26_b}. Y en esta les fue bien en los dos mundos: {g28_a} contra {g28_b}.
-On that last island, the low gravity animals even climbed one shelf higher, to {cm28} centimeters. So bigger bodies can happen. They just aren't guaranteed.
-En esa última isla, los animales con poca gravedad subieron incluso un estante más, hasta {cm28} centímetros. Así que los cuerpos más grandes pueden aparecer. Pero no están garantizados.
+On that last island, the low gravity animals climbed one shelf higher, to {cm28} centimeters. So we checked our copies of World B, and {up_ctl} of the {n_ctl} had done it too. With normal gravity, it didn't happen once in {n_one} runs. Low gravity seems to open the door to bigger bodies. It just doesn't push anyone through.
+En esa última isla, los animales con poca gravedad subieron un estante más, hasta {cm28} centímetros. Así que miramos nuestras copias del Mundo B, y {up_ctl} de las {n_ctl} también lo habían hecho. Con gravedad normal no pasó ni una vez en {n_one} simulaciones. La poca gravedad parece abrir la puerta a cuerpos más grandes. Pero no empuja a nadie a cruzarla.
 
 # 10. Turning the dial | Girar la rueda
 One last experiment. We went back to our first island, and treated gravity like a dial.

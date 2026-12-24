@@ -31,7 +31,9 @@ def values():
     y100 = b["timeline"]["100"]["pop"] / a["timeline"]["100"]["pop"]; assert 2.9 < y100 < 3.2
     assert 2.0 < b["tall"] / a["tall"] < 2.25 and .07 < ta["saving_half"] < .09 and .155 < ta["gravity_share_1g"] < .175
     cm = lambda m: round(m * 100)
-    return dict(extra=len(f["control"]) + len(f["dial"]) + len(f["seeds"]), seed=f["seed"], years=f["years"], founders=f["founders"], tall_a=a["tall"], tall_b=b["tall"], short_a=a["short"], short_b=b["short"],
+    one = [a["tall_reach"]] + [r["tall_reach"] for r in ctl_a] + [p[1.]["tall_reach"] for p in pairs.values()]; half = [b["tall_reach"]] + [r["tall_reach"] for r in ctl_b] + [p[.5]["tall_reach"] for p in pairs.values()]
+    up = sum(r["tall_reach"] > 1.35 for r in ctl_b); assert max(one) < 1.25 and pairs[1228][.5]["tall_reach"] > 1.5 and all(h < 1.25 or h > 1.5 for h in half)
+    return dict(up_ctl=up, n_ctl=len(ctl_b), n_one=len(one), h_one=[cm(h) for h in one], h_half=[cm(h) for h in half], extra=len(f["control"]) + len(f["dial"]) + len(f["seeds"]), seed=f["seed"], years=f["years"], founders=f["founders"], tall_a=a["tall"], tall_b=b["tall"], short_a=a["short"], short_b=b["short"],
         pop_a=a["pop"], pop_b=b["pop"], births_a=a["births"], births_b=b["births"], low_a=a["low_pop"], low_b=b["low_pop"], east_a=a["east_year"], east_b=b["east_year"],
         y100_a=a["timeline"]["100"]["pop"], y100_b=b["timeline"]["100"]["pop"], fam20_a=a["families_by_year"]["20"], fam20_b=b["families_by_year"]["20"],
         last37_a=a["family_last_seen"]["37"], last54_b=b["family_last_seen"]["54"], last48_b=b["family_last_seen"]["48"], last44_a=a["family_last_seen"]["44"],

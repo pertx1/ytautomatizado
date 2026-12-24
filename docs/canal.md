@@ -47,8 +47,9 @@
 
 ## 7. Voz
 - [TÚ] En inglés, con el guion traducido al español antes de grabar.
-- [YO] Kokoro, gratis y en local. Voz pendiente de que la elijas.
+- [YO] Kokoro, gratis y en local.
+- [TÚ] Voz elegida: `af_heart`.
 
 ## 8. Fases
-- [TÚ] Fase 1: muestra de 30 segundos. Parar y pedir OK.
-- [YO] Fase 2 (sin empezar): primer vídeo completo de 12 a 15 minutos.
+- [TÚ] Fase 1: muestra de 30 segundos. Estilo aprobado el 24/12/2026.
+- [TÚ] Fase 2: primer vídeo completo, con la gravedad a la mitad. Guion traducido primero y parar antes de grabar la voz.

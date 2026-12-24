@@ -17,8 +17,10 @@ def same(r1, r2):
                                   for p, q in zip(r1[2], r2[2]))
 
 
-def test_config_changes_exactly_one_rule():
-    assert check_one_rule(A, B) == "gravity"
+@pytest.mark.parametrize("cfg", sorted(FOLDER.parent.glob("*/config.json")), ids=lambda p: p.parent.name)
+def test_every_video_changes_exactly_one_rule(cfg):
+    c, a, b = load(cfg.parent); rule = check_one_rule(a, b)
+    assert same(run(c["seed"], a, Y), run(c["seed"], replace(b, **{rule: getattr(a, rule)}), Y))
 
 
 @pytest.mark.parametrize("extra", [dict(food=1.1), dict(climate=1.0), dict(founders=61)])

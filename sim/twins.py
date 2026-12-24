@@ -40,7 +40,7 @@ def main(folder):
             w = csv.DictWriter(f, keys); w.writeheader(); w.writerows(log)
         np.savez_compressed(out / f"snaps_{n}.npz", years=[s["year"] for s in snaps],
                             count=[len(s["x"]) for s in snaps],
-                            **{k: np.concatenate([s[k] for s in snaps]) for k in "xyg"})
+                            **{k: np.concatenate([s[k] for s in snaps]) for k in "xygf"})
         print(n, log[-1])
     print("regla que cambia:", rule)
 

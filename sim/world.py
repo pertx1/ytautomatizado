@@ -156,7 +156,7 @@ def step(state, land, cap, rules, seed, year):
             c = g[par].copy(); m = mut[free]
             c[:, :4] *= np.exp(m[:, :4] * MUT[:4])
             c[:, 4:] = np.clip(c[:, 4:] + m[:, 4:] * MUT[4:], 0, 1)
-            g[free] = c; x[free] = x[par]; y[free] = y[par]; age[free] = 0
+            g[free] = c; state["fid"][free] = state["fid"][par]; x[free] = x[par]; y[free] = y[par]; age[free] = 0
             en[par] -= 0.45; en[free] = 0.4; alive[free] = True
     return births, deaths
 
@@ -168,7 +168,8 @@ def start(seed, land, cap, rules):
     n = rules.founders
     near = np.argsort((xs - xs[k]) ** 2 + (ys - ys[k]) ** 2, kind="stable")[:n]   # uno por celda
     s = dict(alive=np.zeros(CAP, bool), g=np.tile(ANCESTOR, (CAP, 1)), x=np.full(CAP, xs[k]),
-             y=np.full(CAP, ys[k]), age=np.zeros(CAP, int), en=np.full(CAP, 0.6), food=cap.copy())
+             y=np.full(CAP, ys[k]), age=np.zeros(CAP, int), en=np.full(CAP, 0.6), food=cap.copy(),
+             fid=np.arange(CAP))                # fid = fundador del que desciende; solo se observa, no influye
     s["alive"][:n] = True; s["x"][:n] = xs[near]; s["y"][:n] = ys[near]
     m = rng.standard_normal((n, len(GENES)))
     s["g"][:n, :4] *= np.exp(m[:, :4] * MUT[:4]); s["g"][:n, 4:] = np.clip(s["g"][:n, 4:] + m[:, 4:] * MUT[4:], 0, 1)
@@ -193,6 +194,6 @@ def run(seed, rules, years, every=10):
             row["reach_max"] = round(float(reach(g).max()), 4)
         log.append(row)
         if yr % every == 0:
-            snaps.append(dict(year=yr, x=s["x"][a].astype("i2"), y=s["y"][a].astype("i2"), g=g.astype("f4")))
+            snaps.append(dict(year=yr, x=s["x"][a].astype("i2"), y=s["y"][a].astype("i2"), g=g.astype("f4"), f=s["fid"][a].astype("i2")))
         if not len(a): break
     return land, log, snaps

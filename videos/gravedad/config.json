@@ -1,0 +1,6 @@
+{
+  "seed": 1224,
+  "years": 2000,
+  "world_a": {"gravity": 1.0},
+  "world_b": {"gravity": 0.5}
+}

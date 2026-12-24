@@ -19,7 +19,7 @@ def kinds(g):
 
 def snaps(folder, n):
     z = np.load(Path(folder) / f"data/snaps_{n}.npz"); e = np.cumsum(z["count"]); d = {k: z[k] for k in z.files}
-    return [dict(year=int(y), **{k: d[k][b - c:b] for k in "xyg"}) for y, c, b in zip(d["years"], d["count"], e)]
+    return [dict(year=int(y), **{k: d[k][b - c:b] for k in "xygf" if k in d}) for y, c, b in zip(d["years"], d["count"], e)]
 
 
 def _job(a):

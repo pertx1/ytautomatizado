@@ -1,0 +1,144 @@
+{
+ "seed": 1224,
+ "years": 2000,
+ "founders": 60,
+ "gravity_b": 0.5,
+ "a": {
+  "pop": 1213,
+  "tall": 484,
+  "short": 729,
+  "tall_reach": 1.152,
+  "short_reach": 0.341,
+  "tall_mean_last_500y": 491.8,
+  "short_mean_last_500y": 666.3,
+  "histogram_reach": [
+   0,
+   0,
+   102,
+   536,
+   91,
+   0,
+   0,
+   0,
+   0,
+   0,
+   29,
+   368,
+   80,
+   7,
+   0,
+   0,
+   0
+  ]
+ },
+ "b": {
+  "pop": 1809,
+  "tall": 1026,
+  "short": 783,
+  "tall_reach": 1.163,
+  "short_reach": 0.34,
+  "tall_mean_last_500y": 1025.4,
+  "short_mean_last_500y": 738.9,
+  "histogram_reach": [
+   0,
+   0,
+   186,
+   538,
+   59,
+   0,
+   0,
+   0,
+   0,
+   0,
+   53,
+   717,
+   229,
+   25,
+   2,
+   0,
+   0
+  ]
+ },
+ "other_seeds": {
+  "1225": {
+   "a": {
+    "pop": 1257,
+    "tall": 253,
+    "short": 1004,
+    "tall_reach": 1.146,
+    "short_reach": 0.349
+   },
+   "b": {
+    "pop": 1970,
+    "tall": 802,
+    "short": 1168,
+    "tall_reach": 1.164,
+    "short_reach": 0.28
+   }
+  },
+  "1226": {
+   "a": {
+    "pop": 1371,
+    "tall": 192,
+    "short": 1179,
+    "tall_reach": 1.118,
+    "short_reach": 0.33
+   },
+   "b": {
+    "pop": 2111,
+    "tall": 553,
+    "short": 1558,
+    "tall_reach": 1.164,
+    "short_reach": 0.291
+   }
+  },
+  "1227": {
+   "a": {
+    "pop": 944,
+    "tall": 156,
+    "short": 788,
+    "tall_reach": 0.858,
+    "short_reach": 0.329
+   },
+   "b": {
+    "pop": 1606,
+    "tall": 579,
+    "short": 1027,
+    "tall_reach": 1.163,
+    "short_reach": 0.278
+   }
+  },
+  "1228": {
+   "a": {
+    "pop": 1086,
+    "tall": 586,
+    "short": 500,
+    "tall_reach": 1.152,
+    "short_reach": 0.401
+   },
+   "b": {
+    "pop": 1735,
+    "tall": 1029,
+    "short": 706,
+    "tall_reach": 1.565,
+    "short_reach": 0.349
+   }
+  },
+  "1229": {
+   "a": {
+    "pop": 1274,
+    "tall": 371,
+    "short": 903,
+    "tall_reach": 1.16,
+    "short_reach": 0.345
+   },
+   "b": {
+    "pop": 1939,
+    "tall": 779,
+    "short": 1160,
+    "tall_reach": 1.173,
+    "short_reach": 0.276
+   }
+  }
+ }
+}

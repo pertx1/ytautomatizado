@@ -1,0 +1,36 @@
+{
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "id": "s1",
+   "text": "This is one island, twice. Same seed, same coastline, same {founders_words} animals.",
+   "caption": "Same seed. Same coastline. Same {founders} animals."
+  },
+  {
+   "id": "s2",
+   "text": "One rule is different. In World B, gravity is cut in half.",
+   "caption": "One rule is different."
+  },
+  {
+   "id": "s3",
+   "text": "Now, let {years_words} years go by.",
+   "caption": ""
+  },
+  {
+   "id": "s4",
+   "text": "Both worlds end up with two kinds. Short ones on the grass. Tall ones in the forest.",
+   "caption": "Both worlds end up with two kinds"
+  },
+  {
+   "id": "s5",
+   "text": "But count the tall ones. World A: {tall_a_words}. World B: {tall_b_words}.",
+   "caption": "Count the tall ones"
+  },
+  {
+   "id": "s6",
+   "text": "Five more seeds: more tall ones in World B, every time.",
+   "caption": "Five more seeds, same result: more tall ones in World B"
+  }
+ ]
+}

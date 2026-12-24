@@ -5,3 +5,4 @@ skia-python
 soundfile
 kokoro-onnx
 pytest
+fonttools

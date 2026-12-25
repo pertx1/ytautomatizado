@@ -1,0 +1,3505 @@
+[
+ {
+  "kind": "dial",
+  "seed": 1224,
+  "value": -20.0,
+  "end_year": 2,
+  "end_pop": 0,
+  "low": 0,
+  "low_year": 2,
+  "births": 0,
+  "pop": {},
+  "fur": {
+   "0": 0.5
+  },
+  "final": {
+   "pop": 60,
+   "tall": 60,
+   "short": 0,
+   "highland": 0,
+   "north": 60,
+   "tall_fam": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1
+   },
+   "short_fam": {},
+   "tall_g": {
+    "mass": 18.107,
+    "leg": 0.45,
+    "thick": 0.046,
+    "neck": 0.298,
+    "fur": 0.5,
+    "hue": 0.502,
+    "spots": 0.498,
+    "reach": 0.877
+   },
+   "short_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": null
+   },
+   "fur_high": null,
+   "fur_low": 0.5,
+   "fur": 0.5,
+   "fur_temp_corr": -0.12
+  }
+ },
+ {
+  "kind": "dial",
+  "seed": 1224,
+  "value": -15.0,
+  "end_year": 4,
+  "end_pop": 0,
+  "low": 0,
+  "low_year": 4,
+  "births": 0,
+  "pop": {},
+  "fur": {
+   "0": 0.5
+  },
+  "final": {
+   "pop": 60,
+   "tall": 60,
+   "short": 0,
+   "highland": 0,
+   "north": 60,
+   "tall_fam": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1
+   },
+   "short_fam": {},
+   "tall_g": {
+    "mass": 18.107,
+    "leg": 0.45,
+    "thick": 0.046,
+    "neck": 0.298,
+    "fur": 0.5,
+    "hue": 0.502,
+    "spots": 0.498,
+    "reach": 0.877
+   },
+   "short_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": null
+   },
+   "fur_high": null,
+   "fur_low": 0.5,
+   "fur": 0.5,
+   "fur_temp_corr": -0.12
+  }
+ },
+ {
+  "kind": "dial",
+  "seed": 1224,
+  "value": -10.0,
+  "end_year": 17,
+  "end_pop": 0,
+  "low": 0,
+  "low_year": 17,
+  "births": 13,
+  "pop": {},
+  "fur": {
+   "0": 0.5
+  },
+  "final": {
+   "pop": 2,
+   "tall": 2,
+   "short": 0,
+   "highland": 0,
+   "north": 0,
+   "tall_fam": {
+    "38": 1,
+    "54": 1
+   },
+   "short_fam": {},
+   "tall_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": 0.865
+   },
+   "short_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": null
+   },
+   "fur_high": null,
+   "fur_low": null,
+   "fur": null,
+   "fur_temp_corr": -1.0
+  }
+ },
+ {
+  "kind": "dial",
+  "seed": 1224,
+  "value": -5.0,
+  "end_year": 2000,
+  "end_pop": 787,
+  "low": 10,
+  "low_year": 11,
+  "births": 101246,
+  "pop": {
+   "20": 17,
+   "50": 33,
+   "100": 64,
+   "200": 181,
+   "500": 479,
+   "1000": 566,
+   "2000": 787
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.494,
+   "100": 0.497,
+   "200": 0.518,
+   "500": 0.475,
+   "1000": 0.494,
+   "1500": 0.502,
+   "2000": 0.486
+  },
+  "final": {
+   "pop": 787,
+   "tall": 120,
+   "short": 667,
+   "highland": 78,
+   "north": 451,
+   "tall_fam": {
+    "54": 120
+   },
+   "short_fam": {
+    "55": 481,
+    "54": 186
+   },
+   "tall_g": {
+    "mass": 14.098,
+    "leg": 0.434,
+    "thick": 0.045,
+    "neck": 0.308,
+    "fur": 0.456,
+    "hue": 0.471,
+    "spots": 0.186,
+    "reach": 0.843
+   },
+   "short_g": {
+    "mass": 9.098,
+    "leg": 0.155,
+    "thick": 0.031,
+    "neck": 0.065,
+    "fur": 0.504,
+    "hue": 0.358,
+    "spots": 0.596,
+    "reach": 0.346
+   },
+   "fur_high": 0.595,
+   "fur_low": 0.479,
+   "fur": 0.486,
+   "fur_temp_corr": -0.44
+  }
+ },
+ {
+  "kind": "dial",
+  "seed": 1224,
+  "value": 0.0,
+  "end_year": 2000,
+  "end_pop": 1213,
+  "low": 28,
+  "low_year": 4,
+  "births": 190016,
+  "pop": {
+   "20": 72,
+   "50": 178,
+   "100": 333,
+   "200": 726,
+   "500": 963,
+   "1000": 930,
+   "2000": 1213
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.457,
+   "100": 0.428,
+   "200": 0.393,
+   "500": 0.338,
+   "1000": 0.329,
+   "1500": 0.352,
+   "2000": 0.358
+  },
+  "final": {
+   "pop": 1213,
+   "tall": 484,
+   "short": 729,
+   "highland": 253,
+   "north": 756,
+   "tall_fam": {
+    "54": 484
+   },
+   "short_fam": {
+    "48": 593,
+    "54": 136
+   },
+   "tall_g": {
+    "mass": 23.494,
+    "leg": 0.623,
+    "thick": 0.05,
+    "neck": 0.4,
+    "fur": 0.359,
+    "hue": 0.154,
+    "spots": 0.802,
+    "reach": 1.152
+   },
+   "short_g": {
+    "mass": 10.058,
+    "leg": 0.162,
+    "thick": 0.031,
+    "neck": 0.048,
+    "fur": 0.355,
+    "hue": 0.592,
+    "spots": 0.692,
+    "reach": 0.341
+   },
+   "fur_high": 0.422,
+   "fur_low": 0.343,
+   "fur": 0.358,
+   "fur_temp_corr": -0.44
+  }
+ },
+ {
+  "kind": "dial",
+  "seed": 1224,
+  "value": 5.0,
+  "end_year": 2000,
+  "end_pop": 884,
+  "low": 16,
+  "low_year": 7,
+  "births": 131455,
+  "pop": {
+   "20": 63,
+   "50": 165,
+   "100": 405,
+   "200": 566,
+   "500": 646,
+   "1000": 673,
+   "2000": 884
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.449,
+   "100": 0.4,
+   "200": 0.297,
+   "500": 0.248,
+   "1000": 0.215,
+   "1500": 0.241,
+   "2000": 0.217
+  },
+  "final": {
+   "pop": 884,
+   "tall": 280,
+   "short": 604,
+   "highland": 381,
+   "north": 612,
+   "tall_fam": {
+    "60": 218,
+    "54": 62
+   },
+   "short_fam": {
+    "60": 322,
+    "54": 282
+   },
+   "tall_g": {
+    "mass": 14.321,
+    "leg": 0.457,
+    "thick": 0.04,
+    "neck": 0.275,
+    "fur": 0.23,
+    "hue": 0.083,
+    "spots": 0.483,
+    "reach": 0.847
+   },
+   "short_g": {
+    "mass": 10.252,
+    "leg": 0.179,
+    "thick": 0.032,
+    "neck": 0.051,
+    "fur": 0.203,
+    "hue": 0.734,
+    "spots": 0.28,
+    "reach": 0.362
+   },
+   "fur_high": 0.277,
+   "fur_low": 0.153,
+   "fur": 0.217,
+   "fur_temp_corr": -0.47
+  }
+ },
+ {
+  "kind": "dial",
+  "seed": 1224,
+  "value": 10.0,
+  "end_year": 2000,
+  "end_pop": 360,
+  "low": 1,
+  "low_year": 37,
+  "births": 42678,
+  "pop": {
+   "20": 3,
+   "50": 5,
+   "100": 63,
+   "200": 85,
+   "500": 200,
+   "1000": 223,
+   "2000": 360
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.416,
+   "100": 0.374,
+   "200": 0.28,
+   "500": 0.148,
+   "1000": 0.118,
+   "1500": 0.122,
+   "2000": 0.083
+  },
+  "final": {
+   "pop": 360,
+   "tall": 63,
+   "short": 297,
+   "highland": 225,
+   "north": 296,
+   "tall_fam": {
+    "37": 63
+   },
+   "short_fam": {
+    "37": 297
+   },
+   "tall_g": {
+    "mass": 13.77,
+    "leg": 0.435,
+    "thick": 0.044,
+    "neck": 0.288,
+    "fur": 0.082,
+    "hue": 0.649,
+    "spots": 0.49,
+    "reach": 0.84
+   },
+   "short_g": {
+    "mass": 9.725,
+    "leg": 0.216,
+    "thick": 0.035,
+    "neck": 0.062,
+    "fur": 0.083,
+    "hue": 0.505,
+    "spots": 0.235,
+    "reach": 0.408
+   },
+   "fur_high": 0.1,
+   "fur_low": 0.072,
+   "fur": 0.083,
+   "fur_temp_corr": -0.23
+  }
+ },
+ {
+  "kind": "dial",
+  "seed": 1224,
+  "value": 15.0,
+  "end_year": 5,
+  "end_pop": 0,
+  "low": 0,
+  "low_year": 5,
+  "births": 0,
+  "pop": {},
+  "fur": {
+   "0": 0.5
+  },
+  "final": {
+   "pop": 60,
+   "tall": 60,
+   "short": 0,
+   "highland": 0,
+   "north": 60,
+   "tall_fam": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1
+   },
+   "short_fam": {},
+   "tall_g": {
+    "mass": 18.107,
+    "leg": 0.45,
+    "thick": 0.046,
+    "neck": 0.298,
+    "fur": 0.5,
+    "hue": 0.502,
+    "spots": 0.498,
+    "reach": 0.877
+   },
+   "short_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": null
+   },
+   "fur_high": null,
+   "fur_low": 0.5,
+   "fur": 0.5,
+   "fur_temp_corr": -0.12
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1225,
+  "value": 0.0,
+  "end_year": 2000,
+  "end_pop": 1257,
+  "low": 25,
+  "low_year": 6,
+  "births": 215773,
+  "pop": {
+   "20": 53,
+   "50": 144,
+   "100": 610,
+   "200": 891,
+   "500": 1069,
+   "1000": 1241,
+   "2000": 1257
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.486,
+   "100": 0.486,
+   "200": 0.404,
+   "500": 0.378,
+   "1000": 0.37,
+   "1500": 0.38,
+   "2000": 0.376
+  },
+  "final": {
+   "pop": 1257,
+   "tall": 253,
+   "short": 1004,
+   "highland": 497,
+   "north": 608,
+   "tall_fam": {
+    "44": 216,
+    "54": 37
+   },
+   "short_fam": {
+    "54": 1004
+   },
+   "tall_g": {
+    "mass": 22.493,
+    "leg": 0.621,
+    "thick": 0.05,
+    "neck": 0.402,
+    "fur": 0.347,
+    "hue": 0.47,
+    "spots": 0.811,
+    "reach": 1.146
+   },
+   "short_g": {
+    "mass": 10.139,
+    "leg": 0.178,
+    "thick": 0.032,
+    "neck": 0.044,
+    "fur": 0.383,
+    "hue": 0.618,
+    "spots": 0.237,
+    "reach": 0.349
+   },
+   "fur_high": 0.421,
+   "fur_low": 0.344,
+   "fur": 0.376,
+   "fur_temp_corr": -0.5
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1225,
+  "value": -10.0,
+  "end_year": 9,
+  "end_pop": 0,
+  "low": 0,
+  "low_year": 9,
+  "births": 4,
+  "pop": {},
+  "fur": {
+   "0": 0.5
+  },
+  "final": {
+   "pop": 60,
+   "tall": 60,
+   "short": 0,
+   "highland": 0,
+   "north": 4,
+   "tall_fam": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1
+   },
+   "short_fam": {},
+   "tall_g": {
+    "mass": 18.064,
+    "leg": 0.455,
+    "thick": 0.045,
+    "neck": 0.297,
+    "fur": 0.5,
+    "hue": 0.505,
+    "spots": 0.493,
+    "reach": 0.878
+   },
+   "short_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": null
+   },
+   "fur_high": null,
+   "fur_low": 0.5,
+   "fur": 0.5,
+   "fur_temp_corr": 0.31
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1225,
+  "value": 10.0,
+  "end_year": 6,
+  "end_pop": 0,
+  "low": 0,
+  "low_year": 6,
+  "births": 0,
+  "pop": {},
+  "fur": {
+   "0": 0.5
+  },
+  "final": {
+   "pop": 60,
+   "tall": 60,
+   "short": 0,
+   "highland": 0,
+   "north": 4,
+   "tall_fam": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1
+   },
+   "short_fam": {},
+   "tall_g": {
+    "mass": 18.064,
+    "leg": 0.455,
+    "thick": 0.045,
+    "neck": 0.297,
+    "fur": 0.5,
+    "hue": 0.505,
+    "spots": 0.493,
+    "reach": 0.878
+   },
+   "short_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": null
+   },
+   "fur_high": null,
+   "fur_low": 0.5,
+   "fur": 0.5,
+   "fur_temp_corr": 0.31
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1226,
+  "value": 0.0,
+  "end_year": 2000,
+  "end_pop": 1371,
+  "low": 26,
+  "low_year": 9,
+  "births": 229757,
+  "pop": {
+   "20": 61,
+   "50": 201,
+   "100": 577,
+   "200": 771,
+   "500": 1162,
+   "1000": 1298,
+   "2000": 1371
+  },
+  "fur": {
+   "0": 0.496,
+   "50": 0.499,
+   "100": 0.474,
+   "200": 0.429,
+   "500": 0.371,
+   "1000": 0.37,
+   "1500": 0.34,
+   "2000": 0.352
+  },
+  "final": {
+   "pop": 1371,
+   "tall": 192,
+   "short": 1179,
+   "highland": 390,
+   "north": 845,
+   "tall_fam": {
+    "30": 119,
+    "49": 73
+   },
+   "short_fam": {
+    "55": 1175,
+    "49": 4
+   },
+   "tall_g": {
+    "mass": 19.976,
+    "leg": 0.57,
+    "thick": 0.05,
+    "neck": 0.376,
+    "fur": 0.324,
+    "hue": 0.767,
+    "spots": 0.651,
+    "reach": 1.118
+   },
+   "short_g": {
+    "mass": 9.909,
+    "leg": 0.168,
+    "thick": 0.032,
+    "neck": 0.032,
+    "fur": 0.356,
+    "hue": 0.641,
+    "spots": 0.41,
+    "reach": 0.33
+   },
+   "fur_high": 0.406,
+   "fur_low": 0.331,
+   "fur": 0.352,
+   "fur_temp_corr": -0.44
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1226,
+  "value": -10.0,
+  "end_year": 49,
+  "end_pop": 0,
+  "low": 0,
+  "low_year": 49,
+  "births": 52,
+  "pop": {
+   "20": 7
+  },
+  "fur": {
+   "0": 0.496
+  },
+  "final": {
+   "pop": 5,
+   "tall": 5,
+   "short": 0,
+   "highland": 0,
+   "north": 0,
+   "tall_fam": {
+    "43": 3,
+    "45": 1,
+    "49": 1
+   },
+   "short_fam": {},
+   "tall_g": {
+    "mass": 18.13,
+    "leg": 0.446,
+    "thick": 0.047,
+    "neck": 0.296,
+    "fur": 0.524,
+    "hue": 0.506,
+    "spots": 0.478,
+    "reach": 0.871
+   },
+   "short_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": null
+   },
+   "fur_high": null,
+   "fur_low": 0.524,
+   "fur": 0.524,
+   "fur_temp_corr": 0.09
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1226,
+  "value": 10.0,
+  "end_year": 5,
+  "end_pop": 0,
+  "low": 0,
+  "low_year": 5,
+  "births": 0,
+  "pop": {},
+  "fur": {
+   "0": 0.496
+  },
+  "final": {
+   "pop": 60,
+   "tall": 60,
+   "short": 0,
+   "highland": 0,
+   "north": 0,
+   "tall_fam": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1
+   },
+   "short_fam": {},
+   "tall_g": {
+    "mass": 17.856,
+    "leg": 0.446,
+    "thick": 0.045,
+    "neck": 0.299,
+    "fur": 0.496,
+    "hue": 0.498,
+    "spots": 0.493,
+    "reach": 0.875
+   },
+   "short_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": null
+   },
+   "fur_high": null,
+   "fur_low": 0.496,
+   "fur": 0.496,
+   "fur_temp_corr": 0.1
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1227,
+  "value": 0.0,
+  "end_year": 2000,
+  "end_pop": 944,
+  "low": 12,
+  "low_year": 8,
+  "births": 150623,
+  "pop": {
+   "20": 24,
+   "50": 148,
+   "100": 456,
+   "200": 571,
+   "500": 652,
+   "1000": 893,
+   "2000": 944
+  },
+  "fur": {
+   "0": 0.506,
+   "50": 0.483,
+   "100": 0.472,
+   "200": 0.396,
+   "500": 0.364,
+   "1000": 0.342,
+   "1500": 0.341,
+   "2000": 0.376
+  },
+  "final": {
+   "pop": 944,
+   "tall": 156,
+   "short": 788,
+   "highland": 233,
+   "north": 707,
+   "tall_fam": {
+    "60": 156
+   },
+   "short_fam": {
+    "60": 788
+   },
+   "tall_g": {
+    "mass": 15.866,
+    "leg": 0.447,
+    "thick": 0.042,
+    "neck": 0.285,
+    "fur": 0.384,
+    "hue": 0.403,
+    "spots": 0.589,
+    "reach": 0.858
+   },
+   "short_g": {
+    "mass": 9.702,
+    "leg": 0.162,
+    "thick": 0.034,
+    "neck": 0.04,
+    "fur": 0.376,
+    "hue": 0.279,
+    "spots": 0.375,
+    "reach": 0.329
+   },
+   "fur_high": 0.441,
+   "fur_low": 0.354,
+   "fur": 0.376,
+   "fur_temp_corr": -0.41
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1227,
+  "value": -10.0,
+  "end_year": 229,
+  "end_pop": 0,
+  "low": 2,
+  "low_year": 35,
+  "births": 238,
+  "pop": {
+   "20": 4,
+   "50": 6,
+   "100": 11,
+   "200": 10
+  },
+  "fur": {
+   "0": 0.506,
+   "50": 0.568,
+   "100": 0.598,
+   "200": 0.574
+  },
+  "final": {
+   "pop": 3,
+   "tall": 3,
+   "short": 0,
+   "highland": 0,
+   "north": 0,
+   "tall_fam": {
+    "35": 3
+   },
+   "short_fam": {},
+   "tall_g": {
+    "mass": 11.217,
+    "leg": 0.496,
+    "thick": 0.045,
+    "neck": 0.362,
+    "fur": 0.57,
+    "hue": 0.512,
+    "spots": 0.451,
+    "reach": 0.944
+   },
+   "short_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": null
+   },
+   "fur_high": null,
+   "fur_low": 0.57,
+   "fur": 0.57,
+   "fur_temp_corr": -0.53
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1227,
+  "value": 10.0,
+  "end_year": 3,
+  "end_pop": 0,
+  "low": 0,
+  "low_year": 3,
+  "births": 0,
+  "pop": {},
+  "fur": {
+   "0": 0.506
+  },
+  "final": {
+   "pop": 60,
+   "tall": 60,
+   "short": 0,
+   "highland": 0,
+   "north": 0,
+   "tall_fam": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1
+   },
+   "short_fam": {},
+   "tall_g": {
+    "mass": 18.152,
+    "leg": 0.45,
+    "thick": 0.045,
+    "neck": 0.296,
+    "fur": 0.506,
+    "hue": 0.496,
+    "spots": 0.5,
+    "reach": 0.876
+   },
+   "short_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": null
+   },
+   "fur_high": null,
+   "fur_low": 0.506,
+   "fur": 0.506,
+   "fur_temp_corr": 0.28
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1228,
+  "value": 0.0,
+  "end_year": 2000,
+  "end_pop": 1086,
+  "low": 2,
+  "low_year": 36,
+  "births": 147572,
+  "pop": {
+   "20": 9,
+   "50": 4,
+   "100": 6,
+   "200": 108,
+   "500": 657,
+   "1000": 892,
+   "2000": 1086
+  },
+  "fur": {
+   "0": 0.498,
+   "50": 0.428,
+   "100": 0.387,
+   "200": 0.231,
+   "500": 0.312,
+   "1000": 0.315,
+   "1500": 0.302,
+   "2000": 0.321
+  },
+  "final": {
+   "pop": 1086,
+   "tall": 586,
+   "short": 500,
+   "highland": 309,
+   "north": 476,
+   "tall_fam": {
+    "57": 586
+   },
+   "short_fam": {
+    "57": 500
+   },
+   "tall_g": {
+    "mass": 21.249,
+    "leg": 0.63,
+    "thick": 0.05,
+    "neck": 0.386,
+    "fur": 0.331,
+    "hue": 0.549,
+    "spots": 0.275,
+    "reach": 1.152
+   },
+   "short_g": {
+    "mass": 10.433,
+    "leg": 0.2,
+    "thick": 0.035,
+    "neck": 0.078,
+    "fur": 0.307,
+    "hue": 0.618,
+    "spots": 0.42,
+    "reach": 0.401
+   },
+   "fur_high": 0.389,
+   "fur_low": 0.293,
+   "fur": 0.321,
+   "fur_temp_corr": -0.51
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1228,
+  "value": -10.0,
+  "end_year": 2000,
+  "end_pop": 175,
+  "low": 8,
+  "low_year": 24,
+  "births": 24172,
+  "pop": {
+   "20": 9,
+   "50": 21,
+   "100": 19,
+   "200": 94,
+   "500": 77,
+   "1000": 159,
+   "2000": 175
+  },
+  "fur": {
+   "0": 0.498,
+   "50": 0.435,
+   "100": 0.507,
+   "200": 0.592,
+   "500": 0.577,
+   "1000": 0.621,
+   "1500": 0.625,
+   "2000": 0.621
+  },
+  "final": {
+   "pop": 175,
+   "tall": 0,
+   "short": 175,
+   "highland": 17,
+   "north": 0,
+   "tall_fam": {},
+   "short_fam": {
+    "57": 175
+   },
+   "tall_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": null
+   },
+   "short_g": {
+    "mass": 8.534,
+    "leg": 0.15,
+    "thick": 0.03,
+    "neck": 0.068,
+    "fur": 0.621,
+    "hue": 0.517,
+    "spots": 0.895,
+    "reach": 0.336
+   },
+   "fur_high": 0.7,
+   "fur_low": 0.613,
+   "fur": 0.621,
+   "fur_temp_corr": -0.2
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1228,
+  "value": 10.0,
+  "end_year": 3,
+  "end_pop": 0,
+  "low": 0,
+  "low_year": 3,
+  "births": 0,
+  "pop": {},
+  "fur": {
+   "0": 0.498
+  },
+  "final": {
+   "pop": 60,
+   "tall": 60,
+   "short": 0,
+   "highland": 0,
+   "north": 9,
+   "tall_fam": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1
+   },
+   "short_fam": {},
+   "tall_g": {
+    "mass": 17.946,
+    "leg": 0.449,
+    "thick": 0.045,
+    "neck": 0.3,
+    "fur": 0.498,
+    "hue": 0.501,
+    "spots": 0.501,
+    "reach": 0.872
+   },
+   "short_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": null
+   },
+   "fur_high": null,
+   "fur_low": 0.498,
+   "fur": 0.498,
+   "fur_temp_corr": 0.02
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1229,
+  "value": 0.0,
+  "end_year": 2000,
+  "end_pop": 1274,
+  "low": 23,
+  "low_year": 6,
+  "births": 200820,
+  "pop": {
+   "20": 54,
+   "50": 184,
+   "100": 443,
+   "200": 715,
+   "500": 928,
+   "1000": 1114,
+   "2000": 1274
+  },
+  "fur": {
+   "0": 0.498,
+   "50": 0.42,
+   "100": 0.3,
+   "200": 0.289,
+   "500": 0.254,
+   "1000": 0.253,
+   "1500": 0.256,
+   "2000": 0.262
+  },
+  "final": {
+   "pop": 1274,
+   "tall": 371,
+   "short": 903,
+   "highland": 53,
+   "north": 579,
+   "tall_fam": {
+    "24": 371
+   },
+   "short_fam": {
+    "44": 903
+   },
+   "tall_g": {
+    "mass": 21.711,
+    "leg": 0.613,
+    "thick": 0.052,
+    "neck": 0.417,
+    "fur": 0.298,
+    "hue": 0.392,
+    "spots": 0.52,
+    "reach": 1.16
+   },
+   "short_g": {
+    "mass": 10.599,
+    "leg": 0.165,
+    "thick": 0.032,
+    "neck": 0.05,
+    "fur": 0.239,
+    "hue": 0.466,
+    "spots": 0.386,
+    "reach": 0.345
+   },
+   "fur_high": 0.369,
+   "fur_low": 0.256,
+   "fur": 0.262,
+   "fur_temp_corr": -0.44
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1229,
+  "value": -10.0,
+  "end_year": 2000,
+  "end_pop": 598,
+  "low": 13,
+  "low_year": 7,
+  "births": 87311,
+  "pop": {
+   "20": 20,
+   "50": 41,
+   "100": 142,
+   "200": 218,
+   "500": 382,
+   "1000": 482,
+   "2000": 598
+  },
+  "fur": {
+   "0": 0.498,
+   "50": 0.528,
+   "100": 0.542,
+   "200": 0.596,
+   "500": 0.647,
+   "1000": 0.615,
+   "1500": 0.619,
+   "2000": 0.632
+  },
+  "final": {
+   "pop": 598,
+   "tall": 0,
+   "short": 598,
+   "highland": 0,
+   "north": 154,
+   "tall_fam": {},
+   "short_fam": {
+    "52": 598
+   },
+   "tall_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": null
+   },
+   "short_g": {
+    "mass": 9.179,
+    "leg": 0.181,
+    "thick": 0.032,
+    "neck": 0.023,
+    "fur": 0.632,
+    "hue": 0.481,
+    "spots": 0.21,
+    "reach": 0.327
+   },
+   "fur_high": null,
+   "fur_low": 0.632,
+   "fur": 0.632,
+   "fur_temp_corr": -0.49
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1229,
+  "value": 10.0,
+  "end_year": 4,
+  "end_pop": 0,
+  "low": 0,
+  "low_year": 4,
+  "births": 0,
+  "pop": {},
+  "fur": {
+   "0": 0.498
+  },
+  "final": {
+   "pop": 60,
+   "tall": 60,
+   "short": 0,
+   "highland": 0,
+   "north": 0,
+   "tall_fam": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1
+   },
+   "short_fam": {},
+   "tall_g": {
+    "mass": 17.957,
+    "leg": 0.455,
+    "thick": 0.045,
+    "neck": 0.302,
+    "fur": 0.498,
+    "hue": 0.498,
+    "spots": 0.502,
+    "reach": 0.881
+   },
+   "short_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": null
+   },
+   "fur_high": null,
+   "fur_low": 0.498,
+   "fur": 0.498,
+   "fur_temp_corr": -0.03
+  }
+ },
+ {
+  "kind": "control",
+  "seed": 1224,
+  "value": -0.02,
+  "end_year": 2000,
+  "end_pop": 1116,
+  "low": 28,
+  "low_year": 4,
+  "births": 180472,
+  "pop": {
+   "20": 68,
+   "50": 191,
+   "100": 483,
+   "200": 782,
+   "500": 895,
+   "1000": 1011,
+   "2000": 1116
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.426,
+   "100": 0.427,
+   "200": 0.384,
+   "500": 0.328,
+   "1000": 0.344,
+   "1500": 0.353,
+   "2000": 0.35
+  },
+  "final": {
+   "pop": 1116,
+   "tall": 349,
+   "short": 767,
+   "highland": 248,
+   "north": 713,
+   "tall_fam": {
+    "54": 349
+   },
+   "short_fam": {
+    "54": 436,
+    "60": 331
+   },
+   "tall_g": {
+    "mass": 14.511,
+    "leg": 0.43,
+    "thick": 0.045,
+    "neck": 0.304,
+    "fur": 0.321,
+    "hue": 0.448,
+    "spots": 0.667,
+    "reach": 0.854
+   },
+   "short_g": {
+    "mass": 10.773,
+    "leg": 0.206,
+    "thick": 0.034,
+    "neck": 0.058,
+    "fur": 0.364,
+    "hue": 0.468,
+    "spots": 0.585,
+    "reach": 0.391
+   },
+   "fur_high": 0.434,
+   "fur_low": 0.326,
+   "fur": 0.35,
+   "fur_temp_corr": -0.47
+  }
+ },
+ {
+  "kind": "control",
+  "seed": 1224,
+  "value": -0.01,
+  "end_year": 2000,
+  "end_pop": 1129,
+  "low": 28,
+  "low_year": 4,
+  "births": 173483,
+  "pop": {
+   "20": 72,
+   "50": 226,
+   "100": 422,
+   "200": 730,
+   "500": 882,
+   "1000": 909,
+   "2000": 1129
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.465,
+   "100": 0.436,
+   "200": 0.402,
+   "500": 0.35,
+   "1000": 0.354,
+   "1500": 0.353,
+   "2000": 0.335
+  },
+  "final": {
+   "pop": 1129,
+   "tall": 329,
+   "short": 800,
+   "highland": 249,
+   "north": 740,
+   "tall_fam": {
+    "55": 329
+   },
+   "short_fam": {
+    "55": 800
+   },
+   "tall_g": {
+    "mass": 14.929,
+    "leg": 0.455,
+    "thick": 0.039,
+    "neck": 0.285,
+    "fur": 0.333,
+    "hue": 0.681,
+    "spots": 0.716,
+    "reach": 0.856
+   },
+   "short_g": {
+    "mass": 9.474,
+    "leg": 0.176,
+    "thick": 0.034,
+    "neck": 0.058,
+    "fur": 0.339,
+    "hue": 0.509,
+    "spots": 0.19,
+    "reach": 0.358
+   },
+   "fur_high": 0.388,
+   "fur_low": 0.323,
+   "fur": 0.335,
+   "fur_temp_corr": -0.38
+  }
+ },
+ {
+  "kind": "control",
+  "seed": 1224,
+  "value": 0.01,
+  "end_year": 2000,
+  "end_pop": 1048,
+  "low": 28,
+  "low_year": 4,
+  "births": 175554,
+  "pop": {
+   "20": 68,
+   "50": 217,
+   "100": 359,
+   "200": 724,
+   "500": 889,
+   "1000": 932,
+   "2000": 1048
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.458,
+   "100": 0.427,
+   "200": 0.402,
+   "500": 0.315,
+   "1000": 0.326,
+   "1500": 0.355,
+   "2000": 0.341
+  },
+  "final": {
+   "pop": 1048,
+   "tall": 340,
+   "short": 708,
+   "highland": 225,
+   "north": 676,
+   "tall_fam": {
+    "38": 276,
+    "37": 64
+   },
+   "short_fam": {
+    "54": 411,
+    "48": 291,
+    "38": 4,
+    "37": 2
+   },
+   "tall_g": {
+    "mass": 14.463,
+    "leg": 0.447,
+    "thick": 0.042,
+    "neck": 0.289,
+    "fur": 0.335,
+    "hue": 0.376,
+    "spots": 0.646,
+    "reach": 0.853
+   },
+   "short_g": {
+    "mass": 10.368,
+    "leg": 0.185,
+    "thick": 0.032,
+    "neck": 0.049,
+    "fur": 0.349,
+    "hue": 0.719,
+    "spots": 0.366,
+    "reach": 0.359
+   },
+   "fur_high": 0.429,
+   "fur_low": 0.319,
+   "fur": 0.341,
+   "fur_temp_corr": -0.46
+  }
+ },
+ {
+  "kind": "control",
+  "seed": 1224,
+  "value": 0.02,
+  "end_year": 2000,
+  "end_pop": 1064,
+  "low": 27,
+  "low_year": 4,
+  "births": 170943,
+  "pop": {
+   "20": 72,
+   "50": 176,
+   "100": 478,
+   "200": 736,
+   "500": 793,
+   "1000": 888,
+   "2000": 1064
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.455,
+   "100": 0.388,
+   "200": 0.385,
+   "500": 0.351,
+   "1000": 0.34,
+   "1500": 0.33,
+   "2000": 0.354
+  },
+  "final": {
+   "pop": 1064,
+   "tall": 386,
+   "short": 678,
+   "highland": 254,
+   "north": 699,
+   "tall_fam": {
+    "54": 236,
+    "55": 150
+   },
+   "short_fam": {
+    "54": 392,
+    "48": 285,
+    "55": 1
+   },
+   "tall_g": {
+    "mass": 14.756,
+    "leg": 0.456,
+    "thick": 0.042,
+    "neck": 0.283,
+    "fur": 0.387,
+    "hue": 0.643,
+    "spots": 0.64,
+    "reach": 0.855
+   },
+   "short_g": {
+    "mass": 10.26,
+    "leg": 0.191,
+    "thick": 0.032,
+    "neck": 0.066,
+    "fur": 0.339,
+    "hue": 0.819,
+    "spots": 0.511,
+    "reach": 0.379
+   },
+   "fur_high": 0.415,
+   "fur_low": 0.336,
+   "fur": 0.354,
+   "fur_temp_corr": -0.44
+  }
+ },
+ {
+  "kind": "control",
+  "seed": 1224,
+  "value": -10.02,
+  "end_year": 17,
+  "end_pop": 0,
+  "low": 0,
+  "low_year": 17,
+  "births": 13,
+  "pop": {},
+  "fur": {
+   "0": 0.5
+  },
+  "final": {
+   "pop": 2,
+   "tall": 2,
+   "short": 0,
+   "highland": 0,
+   "north": 0,
+   "tall_fam": {
+    "38": 1,
+    "54": 1
+   },
+   "short_fam": {},
+   "tall_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": 0.865
+   },
+   "short_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": null
+   },
+   "fur_high": null,
+   "fur_low": null,
+   "fur": null,
+   "fur_temp_corr": -1.0
+  }
+ },
+ {
+  "kind": "control",
+  "seed": 1224,
+  "value": -10.01,
+  "end_year": 17,
+  "end_pop": 0,
+  "low": 0,
+  "low_year": 17,
+  "births": 13,
+  "pop": {},
+  "fur": {
+   "0": 0.5
+  },
+  "final": {
+   "pop": 2,
+   "tall": 2,
+   "short": 0,
+   "highland": 0,
+   "north": 0,
+   "tall_fam": {
+    "38": 1,
+    "54": 1
+   },
+   "short_fam": {},
+   "tall_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": 0.865
+   },
+   "short_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": null
+   },
+   "fur_high": null,
+   "fur_low": null,
+   "fur": null,
+   "fur_temp_corr": -1.0
+  }
+ },
+ {
+  "kind": "control",
+  "seed": 1224,
+  "value": -9.99,
+  "end_year": 17,
+  "end_pop": 0,
+  "low": 0,
+  "low_year": 17,
+  "births": 13,
+  "pop": {},
+  "fur": {
+   "0": 0.5
+  },
+  "final": {
+   "pop": 2,
+   "tall": 2,
+   "short": 0,
+   "highland": 0,
+   "north": 0,
+   "tall_fam": {
+    "38": 1,
+    "54": 1
+   },
+   "short_fam": {},
+   "tall_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": 0.865
+   },
+   "short_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": null
+   },
+   "fur_high": null,
+   "fur_low": null,
+   "fur": null,
+   "fur_temp_corr": -1.0
+  }
+ },
+ {
+  "kind": "control",
+  "seed": 1224,
+  "value": -9.98,
+  "end_year": 17,
+  "end_pop": 0,
+  "low": 0,
+  "low_year": 17,
+  "births": 13,
+  "pop": {},
+  "fur": {
+   "0": 0.5
+  },
+  "final": {
+   "pop": 2,
+   "tall": 2,
+   "short": 0,
+   "highland": 0,
+   "north": 0,
+   "tall_fam": {
+    "38": 1,
+    "54": 1
+   },
+   "short_fam": {},
+   "tall_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": 0.865
+   },
+   "short_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": null
+   },
+   "fur_high": null,
+   "fur_low": null,
+   "fur": null,
+   "fur_temp_corr": -1.0
+  }
+ },
+ {
+  "kind": "control",
+  "seed": 1224,
+  "value": 9.98,
+  "end_year": 2000,
+  "end_pop": 370,
+  "low": 2,
+  "low_year": 13,
+  "births": 44298,
+  "pop": {
+   "20": 3,
+   "50": 12,
+   "100": 39,
+   "200": 104,
+   "500": 206,
+   "1000": 259,
+   "2000": 370
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.466,
+   "100": 0.46,
+   "200": 0.236,
+   "500": 0.075,
+   "1000": 0.175,
+   "1500": 0.154,
+   "2000": 0.123
+  },
+  "final": {
+   "pop": 370,
+   "tall": 66,
+   "short": 304,
+   "highland": 223,
+   "north": 310,
+   "tall_fam": {
+    "37": 66
+   },
+   "short_fam": {
+    "37": 304
+   },
+   "tall_g": {
+    "mass": 15.233,
+    "leg": 0.448,
+    "thick": 0.038,
+    "neck": 0.298,
+    "fur": 0.137,
+    "hue": 0.251,
+    "spots": 0.513,
+    "reach": 0.846
+   },
+   "short_g": {
+    "mass": 9.581,
+    "leg": 0.17,
+    "thick": 0.036,
+    "neck": 0.094,
+    "fur": 0.117,
+    "hue": 0.374,
+    "spots": 0.612,
+    "reach": 0.388
+   },
+   "fur_high": 0.143,
+   "fur_low": 0.072,
+   "fur": 0.123,
+   "fur_temp_corr": -0.36
+  }
+ },
+ {
+  "kind": "control",
+  "seed": 1224,
+  "value": 9.99,
+  "end_year": 2000,
+  "end_pop": 381,
+  "low": 2,
+  "low_year": 13,
+  "births": 42944,
+  "pop": {
+   "20": 3,
+   "50": 10,
+   "100": 56,
+   "200": 84,
+   "500": 189,
+   "1000": 261,
+   "2000": 381
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.466,
+   "100": 0.399,
+   "200": 0.344,
+   "500": 0.155,
+   "1000": 0.109,
+   "1500": 0.103,
+   "2000": 0.091
+  },
+  "final": {
+   "pop": 381,
+   "tall": 93,
+   "short": 288,
+   "highland": 243,
+   "north": 299,
+   "tall_fam": {
+    "37": 93
+   },
+   "short_fam": {
+    "37": 288
+   },
+   "tall_g": {
+    "mass": 13.0,
+    "leg": 0.433,
+    "thick": 0.039,
+    "neck": 0.292,
+    "fur": 0.132,
+    "hue": 0.412,
+    "spots": 0.854,
+    "reach": 0.837
+   },
+   "short_g": {
+    "mass": 9.794,
+    "leg": 0.161,
+    "thick": 0.038,
+    "neck": 0.074,
+    "fur": 0.08,
+    "hue": 0.398,
+    "spots": 0.902,
+    "reach": 0.353
+   },
+   "fur_high": 0.108,
+   "fur_low": 0.066,
+   "fur": 0.091,
+   "fur_temp_corr": -0.26
+  }
+ },
+ {
+  "kind": "control",
+  "seed": 1224,
+  "value": 10.01,
+  "end_year": 2000,
+  "end_pop": 319,
+  "low": 2,
+  "low_year": 10,
+  "births": 40441,
+  "pop": {
+   "20": 8,
+   "50": 29,
+   "100": 45,
+   "200": 115,
+   "500": 216,
+   "1000": 227,
+   "2000": 319
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.441,
+   "100": 0.373,
+   "200": 0.252,
+   "500": 0.132,
+   "1000": 0.142,
+   "1500": 0.129,
+   "2000": 0.135
+  },
+  "final": {
+   "pop": 319,
+   "tall": 85,
+   "short": 234,
+   "highland": 232,
+   "north": 247,
+   "tall_fam": {
+    "59": 85
+   },
+   "short_fam": {
+    "59": 234
+   },
+   "tall_g": {
+    "mass": 13.511,
+    "leg": 0.44,
+    "thick": 0.043,
+    "neck": 0.317,
+    "fur": 0.087,
+    "hue": 0.491,
+    "spots": 0.857,
+    "reach": 0.862
+   },
+   "short_g": {
+    "mass": 10.282,
+    "leg": 0.114,
+    "thick": 0.034,
+    "neck": 0.103,
+    "fur": 0.148,
+    "hue": 0.374,
+    "spots": 0.099,
+    "reach": 0.338
+   },
+   "fur_high": 0.153,
+   "fur_low": 0.072,
+   "fur": 0.135,
+   "fur_temp_corr": -0.25
+  }
+ },
+ {
+  "kind": "control",
+  "seed": 1224,
+  "value": 10.02,
+  "end_year": 2000,
+  "end_pop": 348,
+  "low": 2,
+  "low_year": 10,
+  "births": 42558,
+  "pop": {
+   "20": 8,
+   "50": 26,
+   "100": 68,
+   "200": 100,
+   "500": 156,
+   "1000": 245,
+   "2000": 348
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.435,
+   "100": 0.332,
+   "200": 0.247,
+   "500": 0.161,
+   "1000": 0.141,
+   "1500": 0.12,
+   "2000": 0.111
+  },
+  "final": {
+   "pop": 348,
+   "tall": 71,
+   "short": 277,
+   "highland": 222,
+   "north": 280,
+   "tall_fam": {
+    "59": 71
+   },
+   "short_fam": {
+    "59": 277
+   },
+   "tall_g": {
+    "mass": 14.034,
+    "leg": 0.434,
+    "thick": 0.039,
+    "neck": 0.288,
+    "fur": 0.227,
+    "hue": 0.537,
+    "spots": 0.122,
+    "reach": 0.839
+   },
+   "short_g": {
+    "mass": 10.508,
+    "leg": 0.213,
+    "thick": 0.037,
+    "neck": 0.07,
+    "fur": 0.098,
+    "hue": 0.54,
+    "spots": 0.508,
+    "reach": 0.411
+   },
+   "fur_high": 0.158,
+   "fur_low": 0.068,
+   "fur": 0.111,
+   "fur_temp_corr": -0.37
+  }
+ },
+ {
+  "kind": "dial",
+  "seed": 1224,
+  "value": -7.5,
+  "end_year": 42,
+  "end_pop": 0,
+  "low": 0,
+  "low_year": 42,
+  "births": 42,
+  "pop": {
+   "20": 8
+  },
+  "fur": {
+   "0": 0.5
+  },
+  "final": {
+   "pop": 1,
+   "tall": 1,
+   "short": 0,
+   "highland": 0,
+   "north": 0,
+   "tall_fam": {
+    "23": 1
+   },
+   "short_fam": {},
+   "tall_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": 0.861
+   },
+   "short_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": null
+   },
+   "fur_high": null,
+   "fur_low": null,
+   "fur": null,
+   "fur_temp_corr": NaN
+  }
+ },
+ {
+  "kind": "dial",
+  "seed": 1224,
+  "value": -2.5,
+  "end_year": 2000,
+  "end_pop": 1039,
+  "low": 26,
+  "low_year": 9,
+  "births": 161411,
+  "pop": {
+   "20": 48,
+   "50": 125,
+   "100": 266,
+   "200": 654,
+   "500": 844,
+   "1000": 851,
+   "2000": 1039
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.458,
+   "100": 0.493,
+   "200": 0.478,
+   "500": 0.402,
+   "1000": 0.405,
+   "1500": 0.425,
+   "2000": 0.399
+  },
+  "final": {
+   "pop": 1039,
+   "tall": 430,
+   "short": 609,
+   "highland": 155,
+   "north": 569,
+   "tall_fam": {
+    "54": 430
+   },
+   "short_fam": {
+    "54": 609
+   },
+   "tall_g": {
+    "mass": 21.71,
+    "leg": 0.634,
+    "thick": 0.051,
+    "neck": 0.408,
+    "fur": 0.431,
+    "hue": 0.674,
+    "spots": 0.516,
+    "reach": 1.164
+   },
+   "short_g": {
+    "mass": 10.452,
+    "leg": 0.199,
+    "thick": 0.034,
+    "neck": 0.081,
+    "fur": 0.373,
+    "hue": 0.703,
+    "spots": 0.639,
+    "reach": 0.398
+   },
+   "fur_high": 0.5,
+   "fur_low": 0.384,
+   "fur": 0.399,
+   "fur_temp_corr": -0.43
+  }
+ },
+ {
+  "kind": "dial",
+  "seed": 1224,
+  "value": 2.5,
+  "end_year": 2000,
+  "end_pop": 1047,
+  "low": 30,
+  "low_year": 7,
+  "births": 164967,
+  "pop": {
+   "20": 85,
+   "50": 210,
+   "100": 459,
+   "200": 715,
+   "500": 813,
+   "1000": 945,
+   "2000": 1047
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.44,
+   "100": 0.406,
+   "200": 0.321,
+   "500": 0.252,
+   "1000": 0.287,
+   "1500": 0.269,
+   "2000": 0.266
+  },
+  "final": {
+   "pop": 1047,
+   "tall": 306,
+   "short": 741,
+   "highland": 323,
+   "north": 707,
+   "tall_fam": {
+    "49": 285,
+    "54": 21
+   },
+   "short_fam": {
+    "54": 417,
+    "49": 324
+   },
+   "tall_g": {
+    "mass": 15.493,
+    "leg": 0.446,
+    "thick": 0.044,
+    "neck": 0.296,
+    "fur": 0.266,
+    "hue": 0.594,
+    "spots": 0.462,
+    "reach": 0.86
+   },
+   "short_g": {
+    "mass": 10.03,
+    "leg": 0.204,
+    "thick": 0.032,
+    "neck": 0.032,
+    "fur": 0.266,
+    "hue": 0.797,
+    "spots": 0.345,
+    "reach": 0.363
+   },
+   "fur_high": 0.356,
+   "fur_low": 0.229,
+   "fur": 0.266,
+   "fur_temp_corr": -0.5
+  }
+ },
+ {
+  "kind": "dial",
+  "seed": 1224,
+  "value": 7.5,
+  "end_year": 2000,
+  "end_pop": 609,
+  "low": 13,
+  "low_year": 6,
+  "births": 89892,
+  "pop": {
+   "20": 25,
+   "50": 113,
+   "100": 165,
+   "200": 321,
+   "500": 451,
+   "1000": 469,
+   "2000": 609
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.437,
+   "100": 0.339,
+   "200": 0.272,
+   "500": 0.201,
+   "1000": 0.18,
+   "1500": 0.188,
+   "2000": 0.161
+  },
+  "final": {
+   "pop": 609,
+   "tall": 139,
+   "short": 470,
+   "highland": 300,
+   "north": 447,
+   "tall_fam": {
+    "49": 139
+   },
+   "short_fam": {
+    "49": 470
+   },
+   "tall_g": {
+    "mass": 14.48,
+    "leg": 0.457,
+    "thick": 0.044,
+    "neck": 0.284,
+    "fur": 0.18,
+    "hue": 0.871,
+    "spots": 0.555,
+    "reach": 0.856
+   },
+   "short_g": {
+    "mass": 9.846,
+    "leg": 0.162,
+    "thick": 0.034,
+    "neck": 0.049,
+    "fur": 0.151,
+    "hue": 0.706,
+    "spots": 0.687,
+    "reach": 0.337
+   },
+   "fur_high": 0.211,
+   "fur_low": 0.083,
+   "fur": 0.161,
+   "fur_temp_corr": -0.46
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1225,
+  "value": -5.0,
+  "end_year": 2000,
+  "end_pop": 970,
+  "low": 10,
+  "low_year": 49,
+  "births": 123928,
+  "pop": {
+   "20": 14,
+   "50": 9,
+   "100": 69,
+   "200": 214,
+   "500": 533,
+   "1000": 785,
+   "2000": 970
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.511,
+   "100": 0.554,
+   "200": 0.543,
+   "500": 0.49,
+   "1000": 0.496,
+   "1500": 0.541,
+   "2000": 0.477
+  },
+  "final": {
+   "pop": 970,
+   "tall": 139,
+   "short": 831,
+   "highland": 223,
+   "north": 405,
+   "tall_fam": {
+    "2": 139
+   },
+   "short_fam": {
+    "2": 831
+   },
+   "tall_g": {
+    "mass": 21.007,
+    "leg": 0.604,
+    "thick": 0.045,
+    "neck": 0.394,
+    "fur": 0.436,
+    "hue": 0.185,
+    "spots": 0.176,
+    "reach": 1.139
+   },
+   "short_g": {
+    "mass": 9.514,
+    "leg": 0.158,
+    "thick": 0.03,
+    "neck": 0.052,
+    "fur": 0.487,
+    "hue": 0.404,
+    "spots": 0.197,
+    "reach": 0.336
+   },
+   "fur_high": 0.596,
+   "fur_low": 0.452,
+   "fur": 0.477,
+   "fur_temp_corr": -0.53
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1225,
+  "value": 5.0,
+  "end_year": 2000,
+  "end_pop": 1059,
+  "low": 8,
+  "low_year": 6,
+  "births": 168750,
+  "pop": {
+   "20": 15,
+   "50": 52,
+   "100": 361,
+   "200": 559,
+   "500": 778,
+   "1000": 1029,
+   "2000": 1059
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.466,
+   "100": 0.425,
+   "200": 0.314,
+   "500": 0.221,
+   "1000": 0.21,
+   "1500": 0.24,
+   "2000": 0.226
+  },
+  "final": {
+   "pop": 1059,
+   "tall": 141,
+   "short": 918,
+   "highland": 654,
+   "north": 550,
+   "tall_fam": {
+    "54": 141
+   },
+   "short_fam": {
+    "54": 918
+   },
+   "tall_g": {
+    "mass": 15.098,
+    "leg": 0.431,
+    "thick": 0.044,
+    "neck": 0.301,
+    "fur": 0.233,
+    "hue": 0.796,
+    "spots": 0.097,
+    "reach": 0.848
+   },
+   "short_g": {
+    "mass": 10.303,
+    "leg": 0.189,
+    "thick": 0.032,
+    "neck": 0.042,
+    "fur": 0.223,
+    "hue": 0.551,
+    "spots": 0.311,
+    "reach": 0.358
+   },
+   "fur_high": 0.247,
+   "fur_low": 0.179,
+   "fur": 0.226,
+   "fur_temp_corr": -0.43
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1226,
+  "value": -5.0,
+  "end_year": 2000,
+  "end_pop": 973,
+  "low": 36,
+  "low_year": 6,
+  "births": 140782,
+  "pop": {
+   "20": 47,
+   "50": 115,
+   "100": 223,
+   "200": 526,
+   "500": 635,
+   "1000": 795,
+   "2000": 973
+  },
+  "fur": {
+   "0": 0.496,
+   "50": 0.489,
+   "100": 0.485,
+   "200": 0.499,
+   "500": 0.532,
+   "1000": 0.541,
+   "1500": 0.526,
+   "2000": 0.517
+  },
+  "final": {
+   "pop": 973,
+   "tall": 45,
+   "short": 928,
+   "highland": 190,
+   "north": 570,
+   "tall_fam": {
+    "49": 45
+   },
+   "short_fam": {
+    "49": 508,
+    "45": 420
+   },
+   "tall_g": {
+    "mass": 16.762,
+    "leg": 0.413,
+    "thick": 0.037,
+    "neck": 0.303,
+    "fur": 0.507,
+    "hue": 0.425,
+    "spots": 0.469,
+    "reach": 0.855
+   },
+   "short_g": {
+    "mass": 9.37,
+    "leg": 0.166,
+    "thick": 0.035,
+    "neck": 0.045,
+    "fur": 0.519,
+    "hue": 0.353,
+    "spots": 0.248,
+    "reach": 0.33
+   },
+   "fur_high": 0.583,
+   "fur_low": 0.503,
+   "fur": 0.517,
+   "fur_temp_corr": -0.52
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1226,
+  "value": 5.0,
+  "end_year": 2000,
+  "end_pop": 1189,
+  "low": 4,
+  "low_year": 8,
+  "births": 181745,
+  "pop": {
+   "20": 12,
+   "50": 113,
+   "100": 405,
+   "200": 539,
+   "500": 857,
+   "1000": 1075,
+   "2000": 1189
+  },
+  "fur": {
+   "0": 0.496,
+   "50": 0.516,
+   "100": 0.456,
+   "200": 0.372,
+   "500": 0.218,
+   "1000": 0.173,
+   "1500": 0.209,
+   "2000": 0.21
+  },
+  "final": {
+   "pop": 1189,
+   "tall": 45,
+   "short": 1144,
+   "highland": 533,
+   "north": 733,
+   "tall_fam": {
+    "30": 45
+   },
+   "short_fam": {
+    "30": 1088,
+    "47": 56
+   },
+   "tall_g": {
+    "mass": 15.799,
+    "leg": 0.468,
+    "thick": 0.039,
+    "neck": 0.267,
+    "fur": 0.226,
+    "hue": 0.16,
+    "spots": 0.284,
+    "reach": 0.871
+   },
+   "short_g": {
+    "mass": 9.544,
+    "leg": 0.155,
+    "thick": 0.035,
+    "neck": 0.029,
+    "fur": 0.21,
+    "hue": 0.478,
+    "spots": 0.314,
+    "reach": 0.309
+   },
+   "fur_high": 0.241,
+   "fur_low": 0.181,
+   "fur": 0.21,
+   "fur_temp_corr": -0.35
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1227,
+  "value": -5.0,
+  "end_year": 2000,
+  "end_pop": 678,
+  "low": 19,
+  "low_year": 10,
+  "births": 92660,
+  "pop": {
+   "20": 48,
+   "50": 90,
+   "100": 163,
+   "200": 279,
+   "500": 414,
+   "1000": 516,
+   "2000": 678
+  },
+  "fur": {
+   "0": 0.506,
+   "50": 0.494,
+   "100": 0.466,
+   "200": 0.466,
+   "500": 0.505,
+   "1000": 0.487,
+   "1500": 0.501,
+   "2000": 0.516
+  },
+  "final": {
+   "pop": 678,
+   "tall": 147,
+   "short": 531,
+   "highland": 74,
+   "north": 486,
+   "tall_fam": {
+    "50": 147
+   },
+   "short_fam": {
+    "57": 382,
+    "46": 146,
+    "50": 3
+   },
+   "tall_g": {
+    "mass": 13.467,
+    "leg": 0.444,
+    "thick": 0.04,
+    "neck": 0.296,
+    "fur": 0.425,
+    "hue": 0.409,
+    "spots": 0.116,
+    "reach": 0.854
+   },
+   "short_g": {
+    "mass": 9.965,
+    "leg": 0.186,
+    "thick": 0.032,
+    "neck": 0.054,
+    "fur": 0.563,
+    "hue": 0.351,
+    "spots": 0.213,
+    "reach": 0.367
+   },
+   "fur_high": 0.564,
+   "fur_low": 0.503,
+   "fur": 0.516,
+   "fur_temp_corr": -0.43
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1227,
+  "value": 5.0,
+  "end_year": 14,
+  "end_pop": 0,
+  "low": 0,
+  "low_year": 14,
+  "births": 0,
+  "pop": {},
+  "fur": {
+   "0": 0.506
+  },
+  "final": {
+   "pop": 2,
+   "tall": 2,
+   "short": 0,
+   "highland": 0,
+   "north": 0,
+   "tall_fam": {
+    "57": 1,
+    "60": 1
+   },
+   "short_fam": {},
+   "tall_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": 0.866
+   },
+   "short_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": null
+   },
+   "fur_high": null,
+   "fur_low": null,
+   "fur": null,
+   "fur_temp_corr": 1.0
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1228,
+  "value": -5.0,
+  "end_year": 2000,
+  "end_pop": 654,
+  "low": 21,
+  "low_year": 6,
+  "births": 106588,
+  "pop": {
+   "20": 39,
+   "50": 100,
+   "100": 228,
+   "200": 382,
+   "500": 550,
+   "1000": 624,
+   "2000": 654
+  },
+  "fur": {
+   "0": 0.498,
+   "50": 0.477,
+   "100": 0.437,
+   "200": 0.452,
+   "500": 0.455,
+   "1000": 0.474,
+   "1500": 0.473,
+   "2000": 0.44
+  },
+  "final": {
+   "pop": 654,
+   "tall": 265,
+   "short": 389,
+   "highland": 76,
+   "north": 144,
+   "tall_fam": {
+    "57": 265
+   },
+   "short_fam": {
+    "57": 389
+   },
+   "tall_g": {
+    "mass": 14.952,
+    "leg": 0.455,
+    "thick": 0.045,
+    "neck": 0.291,
+    "fur": 0.47,
+    "hue": 0.254,
+    "spots": 0.396,
+    "reach": 0.853
+   },
+   "short_g": {
+    "mass": 10.033,
+    "leg": 0.179,
+    "thick": 0.034,
+    "neck": 0.058,
+    "fur": 0.413,
+    "hue": 0.26,
+    "spots": 0.194,
+    "reach": 0.361
+   },
+   "fur_high": 0.524,
+   "fur_low": 0.433,
+   "fur": 0.44,
+   "fur_temp_corr": -0.4
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1228,
+  "value": 5.0,
+  "end_year": 7,
+  "end_pop": 0,
+  "low": 0,
+  "low_year": 7,
+  "births": 0,
+  "pop": {},
+  "fur": {
+   "0": 0.498
+  },
+  "final": {
+   "pop": 60,
+   "tall": 60,
+   "short": 0,
+   "highland": 0,
+   "north": 9,
+   "tall_fam": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1
+   },
+   "short_fam": {},
+   "tall_g": {
+    "mass": 17.946,
+    "leg": 0.449,
+    "thick": 0.045,
+    "neck": 0.3,
+    "fur": 0.498,
+    "hue": 0.501,
+    "spots": 0.501,
+    "reach": 0.872
+   },
+   "short_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": null
+   },
+   "fur_high": null,
+   "fur_low": 0.498,
+   "fur": 0.498,
+   "fur_temp_corr": 0.02
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1229,
+  "value": -5.0,
+  "end_year": 2000,
+  "end_pop": 1147,
+  "low": 33,
+  "low_year": 6,
+  "births": 195133,
+  "pop": {
+   "20": 60,
+   "50": 193,
+   "100": 544,
+   "200": 748,
+   "500": 976,
+   "1000": 1076,
+   "2000": 1147
+  },
+  "fur": {
+   "0": 0.498,
+   "50": 0.482,
+   "100": 0.453,
+   "200": 0.43,
+   "500": 0.437,
+   "1000": 0.415,
+   "1500": 0.432,
+   "2000": 0.441
+  },
+  "final": {
+   "pop": 1147,
+   "tall": 142,
+   "short": 1005,
+   "highland": 10,
+   "north": 385,
+   "tall_fam": {
+    "51": 142
+   },
+   "short_fam": {
+    "51": 1005
+   },
+   "tall_g": {
+    "mass": 14.414,
+    "leg": 0.45,
+    "thick": 0.039,
+    "neck": 0.293,
+    "fur": 0.472,
+    "hue": 0.108,
+    "spots": 0.45,
+    "reach": 0.857
+   },
+   "short_g": {
+    "mass": 10.03,
+    "leg": 0.175,
+    "thick": 0.033,
+    "neck": 0.056,
+    "fur": 0.437,
+    "hue": 0.804,
+    "spots": 0.32,
+    "reach": 0.357
+   },
+   "fur_high": 0.421,
+   "fur_low": 0.441,
+   "fur": 0.441,
+   "fur_temp_corr": -0.37
+  }
+ },
+ {
+  "kind": "seeds",
+  "seed": 1229,
+  "value": 5.0,
+  "end_year": 77,
+  "end_pop": 0,
+  "low": 4,
+  "low_year": 12,
+  "births": 30,
+  "pop": {
+   "20": 6,
+   "50": 2
+  },
+  "fur": {
+   "0": 0.498,
+   "50": 0.475
+  },
+  "final": {
+   "pop": 2,
+   "tall": 2,
+   "short": 0,
+   "highland": 0,
+   "north": 2,
+   "tall_fam": {
+    "51": 2
+   },
+   "short_fam": {},
+   "tall_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": 0.848
+   },
+   "short_g": {
+    "mass": null,
+    "leg": null,
+    "thick": null,
+    "neck": null,
+    "fur": null,
+    "hue": null,
+    "spots": null,
+    "reach": null
+   },
+   "fur_high": null,
+   "fur_low": null,
+   "fur": null,
+   "fur_temp_corr": 1.0
+  }
+ },
+ {
+  "kind": "control",
+  "seed": 1224,
+  "value": -5.02,
+  "end_year": 2000,
+  "end_pop": 704,
+  "low": 9,
+  "low_year": 10,
+  "births": 99880,
+  "pop": {
+   "20": 17,
+   "50": 36,
+   "100": 94,
+   "200": 253,
+   "500": 545,
+   "1000": 551,
+   "2000": 704
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.433,
+   "100": 0.398,
+   "200": 0.449,
+   "500": 0.481,
+   "1000": 0.461,
+   "1500": 0.516,
+   "2000": 0.518
+  },
+  "final": {
+   "pop": 704,
+   "tall": 124,
+   "short": 580,
+   "highland": 62,
+   "north": 408,
+   "tall_fam": {
+    "54": 124
+   },
+   "short_fam": {
+    "54": 580
+   },
+   "tall_g": {
+    "mass": 15.274,
+    "leg": 0.455,
+    "thick": 0.042,
+    "neck": 0.29,
+    "fur": 0.553,
+    "hue": 0.267,
+    "spots": 0.232,
+    "reach": 0.859
+   },
+   "short_g": {
+    "mass": 9.726,
+    "leg": 0.187,
+    "thick": 0.034,
+    "neck": 0.065,
+    "fur": 0.514,
+    "hue": 0.39,
+    "spots": 0.44,
+    "reach": 0.374
+   },
+   "fur_high": 0.603,
+   "fur_low": 0.514,
+   "fur": 0.518,
+   "fur_temp_corr": -0.4
+  }
+ },
+ {
+  "kind": "control",
+  "seed": 1224,
+  "value": -5.01,
+  "end_year": 2000,
+  "end_pop": 710,
+  "low": 10,
+  "low_year": 10,
+  "births": 99947,
+  "pop": {
+   "20": 17,
+   "50": 31,
+   "100": 59,
+   "200": 209,
+   "500": 500,
+   "1000": 542,
+   "2000": 710
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.496,
+   "100": 0.502,
+   "200": 0.512,
+   "500": 0.482,
+   "1000": 0.483,
+   "1500": 0.485,
+   "2000": 0.465
+  },
+  "final": {
+   "pop": 710,
+   "tall": 185,
+   "short": 525,
+   "highland": 54,
+   "north": 360,
+   "tall_fam": {
+    "54": 185
+   },
+   "short_fam": {
+    "54": 382,
+    "55": 143
+   },
+   "tall_g": {
+    "mass": 14.741,
+    "leg": 0.46,
+    "thick": 0.039,
+    "neck": 0.32,
+    "fur": 0.489,
+    "hue": 0.563,
+    "spots": 0.311,
+    "reach": 0.881
+   },
+   "short_g": {
+    "mass": 9.969,
+    "leg": 0.19,
+    "thick": 0.036,
+    "neck": 0.069,
+    "fur": 0.459,
+    "hue": 0.534,
+    "spots": 0.543,
+    "reach": 0.381
+   },
+   "fur_high": 0.522,
+   "fur_low": 0.461,
+   "fur": 0.465,
+   "fur_temp_corr": -0.33
+  }
+ },
+ {
+  "kind": "control",
+  "seed": 1224,
+  "value": -4.99,
+  "end_year": 2000,
+  "end_pop": 750,
+  "low": 10,
+  "low_year": 11,
+  "births": 105553,
+  "pop": {
+   "20": 17,
+   "50": 33,
+   "100": 76,
+   "200": 166,
+   "500": 519,
+   "1000": 627,
+   "2000": 750
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.494,
+   "100": 0.543,
+   "200": 0.583,
+   "500": 0.488,
+   "1000": 0.516,
+   "1500": 0.508,
+   "2000": 0.471
+  },
+  "final": {
+   "pop": 750,
+   "tall": 152,
+   "short": 598,
+   "highland": 47,
+   "north": 437,
+   "tall_fam": {
+    "54": 152
+   },
+   "short_fam": {
+    "54": 416,
+    "55": 182
+   },
+   "tall_g": {
+    "mass": 14.054,
+    "leg": 0.451,
+    "thick": 0.042,
+    "neck": 0.281,
+    "fur": 0.501,
+    "hue": 0.102,
+    "spots": 0.15,
+    "reach": 0.844
+   },
+   "short_g": {
+    "mass": 9.701,
+    "leg": 0.179,
+    "thick": 0.031,
+    "neck": 0.052,
+    "fur": 0.458,
+    "hue": 0.709,
+    "spots": 0.387,
+    "reach": 0.353
+   },
+   "fur_high": 0.568,
+   "fur_low": 0.466,
+   "fur": 0.471,
+   "fur_temp_corr": -0.36
+  }
+ },
+ {
+  "kind": "control",
+  "seed": 1224,
+  "value": -4.98,
+  "end_year": 2000,
+  "end_pop": 726,
+  "low": 9,
+  "low_year": 29,
+  "births": 95667,
+  "pop": {
+   "20": 17,
+   "50": 25,
+   "100": 51,
+   "200": 195,
+   "500": 454,
+   "1000": 548,
+   "2000": 726
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.46,
+   "100": 0.544,
+   "200": 0.535,
+   "500": 0.482,
+   "1000": 0.489,
+   "1500": 0.471,
+   "2000": 0.486
+  },
+  "final": {
+   "pop": 726,
+   "tall": 160,
+   "short": 566,
+   "highland": 58,
+   "north": 397,
+   "tall_fam": {
+    "38": 160
+   },
+   "short_fam": {
+    "38": 566
+   },
+   "tall_g": {
+    "mass": 13.67,
+    "leg": 0.453,
+    "thick": 0.04,
+    "neck": 0.295,
+    "fur": 0.42,
+    "hue": 0.366,
+    "spots": 0.509,
+    "reach": 0.86
+   },
+   "short_g": {
+    "mass": 9.637,
+    "leg": 0.172,
+    "thick": 0.036,
+    "neck": 0.053,
+    "fur": 0.498,
+    "hue": 0.52,
+    "spots": 0.791,
+    "reach": 0.35
+   },
+   "fur_high": 0.538,
+   "fur_low": 0.478,
+   "fur": 0.486,
+   "fur_temp_corr": -0.38
+  }
+ },
+ {
+  "kind": "control",
+  "seed": 1224,
+  "value": 4.98,
+  "end_year": 2000,
+  "end_pop": 855,
+  "low": 16,
+  "low_year": 7,
+  "births": 134289,
+  "pop": {
+   "20": 62,
+   "50": 177,
+   "100": 358,
+   "200": 510,
+   "500": 672,
+   "1000": 729,
+   "2000": 855
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.428,
+   "100": 0.398,
+   "200": 0.329,
+   "500": 0.231,
+   "1000": 0.23,
+   "1500": 0.225,
+   "2000": 0.223
+  },
+  "final": {
+   "pop": 855,
+   "tall": 259,
+   "short": 596,
+   "highland": 357,
+   "north": 583,
+   "tall_fam": {
+    "54": 259
+   },
+   "short_fam": {
+    "54": 328,
+    "60": 268
+   },
+   "tall_g": {
+    "mass": 14.85,
+    "leg": 0.46,
+    "thick": 0.041,
+    "neck": 0.28,
+    "fur": 0.274,
+    "hue": 0.424,
+    "spots": 0.602,
+    "reach": 0.855
+   },
+   "short_g": {
+    "mass": 10.108,
+    "leg": 0.206,
+    "thick": 0.033,
+    "neck": 0.05,
+    "fur": 0.187,
+    "hue": 0.625,
+    "spots": 0.782,
+    "reach": 0.381
+   },
+   "fur_high": 0.298,
+   "fur_low": 0.175,
+   "fur": 0.223,
+   "fur_temp_corr": -0.48
+  }
+ },
+ {
+  "kind": "control",
+  "seed": 1224,
+  "value": 4.99,
+  "end_year": 2000,
+  "end_pop": 841,
+  "low": 16,
+  "low_year": 7,
+  "births": 133494,
+  "pop": {
+   "20": 62,
+   "50": 162,
+   "100": 395,
+   "200": 562,
+   "500": 657,
+   "1000": 710,
+   "2000": 841
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.439,
+   "100": 0.38,
+   "200": 0.298,
+   "500": 0.235,
+   "1000": 0.24,
+   "1500": 0.201,
+   "2000": 0.212
+  },
+  "final": {
+   "pop": 841,
+   "tall": 306,
+   "short": 535,
+   "highland": 334,
+   "north": 594,
+   "tall_fam": {
+    "37": 217,
+    "54": 89
+   },
+   "short_fam": {
+    "60": 299,
+    "37": 229,
+    "54": 7
+   },
+   "tall_g": {
+    "mass": 14.582,
+    "leg": 0.454,
+    "thick": 0.043,
+    "neck": 0.285,
+    "fur": 0.215,
+    "hue": 0.501,
+    "spots": 0.487,
+    "reach": 0.852
+   },
+   "short_g": {
+    "mass": 10.949,
+    "leg": 0.181,
+    "thick": 0.035,
+    "neck": 0.061,
+    "fur": 0.209,
+    "hue": 0.276,
+    "spots": 0.401,
+    "reach": 0.366
+   },
+   "fur_high": 0.268,
+   "fur_low": 0.16,
+   "fur": 0.212,
+   "fur_temp_corr": -0.43
+  }
+ },
+ {
+  "kind": "control",
+  "seed": 1224,
+  "value": 5.01,
+  "end_year": 2000,
+  "end_pop": 855,
+  "low": 16,
+  "low_year": 7,
+  "births": 132035,
+  "pop": {
+   "20": 60,
+   "50": 133,
+   "100": 259,
+   "200": 563,
+   "500": 643,
+   "1000": 772,
+   "2000": 855
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.442,
+   "100": 0.415,
+   "200": 0.337,
+   "500": 0.225,
+   "1000": 0.191,
+   "1500": 0.232,
+   "2000": 0.231
+  },
+  "final": {
+   "pop": 855,
+   "tall": 294,
+   "short": 561,
+   "highland": 360,
+   "north": 589,
+   "tall_fam": {
+    "54": 149,
+    "37": 145
+   },
+   "short_fam": {
+    "60": 302,
+    "54": 253,
+    "37": 6
+   },
+   "tall_g": {
+    "mass": 14.834,
+    "leg": 0.437,
+    "thick": 0.044,
+    "neck": 0.294,
+    "fur": 0.244,
+    "hue": 0.868,
+    "spots": 0.611,
+    "reach": 0.851
+   },
+   "short_g": {
+    "mass": 9.819,
+    "leg": 0.195,
+    "thick": 0.033,
+    "neck": 0.066,
+    "fur": 0.217,
+    "hue": 0.69,
+    "spots": 0.492,
+    "reach": 0.382
+   },
+   "fur_high": 0.295,
+   "fur_low": 0.171,
+   "fur": 0.231,
+   "fur_temp_corr": -0.5
+  }
+ },
+ {
+  "kind": "control",
+  "seed": 1224,
+  "value": 5.02,
+  "end_year": 2000,
+  "end_pop": 839,
+  "low": 15,
+  "low_year": 7,
+  "births": 135086,
+  "pop": {
+   "20": 56,
+   "50": 161,
+   "100": 289,
+   "200": 572,
+   "500": 649,
+   "1000": 714,
+   "2000": 839
+  },
+  "fur": {
+   "0": 0.5,
+   "50": 0.429,
+   "100": 0.392,
+   "200": 0.291,
+   "500": 0.233,
+   "1000": 0.215,
+   "1500": 0.203,
+   "2000": 0.226
+  },
+  "final": {
+   "pop": 839,
+   "tall": 252,
+   "short": 587,
+   "highland": 349,
+   "north": 584,
+   "tall_fam": {
+    "55": 252
+   },
+   "short_fam": {
+    "60": 316,
+    "55": 271
+   },
+   "tall_g": {
+    "mass": 15.01,
+    "leg": 0.447,
+    "thick": 0.043,
+    "neck": 0.288,
+    "fur": 0.236,
+    "hue": 0.499,
+    "spots": 0.209,
+    "reach": 0.85
+   },
+   "short_g": {
+    "mass": 9.991,
+    "leg": 0.176,
+    "thick": 0.034,
+    "neck": 0.042,
+    "fur": 0.207,
+    "hue": 0.365,
+    "spots": 0.444,
+    "reach": 0.352
+   },
+   "fur_high": 0.293,
+   "fur_low": 0.119,
+   "fur": 0.226,
+   "fur_temp_corr": -0.5
+  }
+ }
+]

@@ -55,3 +55,10 @@ python -m tools.contact videos/gravedad out/x.png s6_2@.9 s8_4@.5   # hoja de fo
 - Hilo: la gravedad decide cuántos; la suerte influye mucho en quiénes. El control de una milésima lo demuestra.
 - Altura: en la pareja principal no hay gigantes (115 y 116 cm), pero con media gravedad 3 de 10 simulaciones suben a unos 156 cm y con gravedad normal ninguna. No decir que la gravedad no cambia los cuerpos.
 - La mediana de altura de todos engaña: hay dos tipos.
+
+## Vídeo 2: el clima (en estudio)
+- Regla elegida: clima. 57 simulaciones de prueba en `docs/exploracion_climate.json` (`sim/scout.py`). En el vídeo hay que decir que se probaron varias temperaturas.
+- Propuesta: B = +10 °C, semilla 1224. Del año 37 al 40 queda un solo animal (el 37) y de él vienen los 360 del final. A acaba con 1.213. Pelo 0,36 → 0,08; por encima de 0,9 de altura vive el 62 % en B y el 21 % en A.
+- Honestidad: con +10 las otras 5 islas se quedan vacías antes del año 10. En las 4 copias casi iguales la isla sobrevive, pero 2 las gana la familia 59.
+- Alternativa: +5 °C (más suave; 2 de 5 islas nuevas aguantan). Con −7,5 o menos no aguanta la isla 1224.
+- Los animales tienen un solo progenitor: explicarlo. El pelo casi no se nota en el dibujo actual: mejorarlo.

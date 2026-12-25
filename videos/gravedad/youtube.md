@@ -1,11 +1,13 @@
 # Textos para YouTube: gravedad a la mitad
 
-## Título (elige uno)
-1. I Cut Gravity in Half for 2,000 Years
-   *Corté la gravedad a la mitad durante 2.000 años* (recomendado)
-2. Same Island, Half the Gravity, 2,000 Years Later
+## Título elegido
+**I Cut Gravity in Half for 2,000 Years**
+*Corté la gravedad a la mitad durante 2.000 años*
+
+Descartados:
+1. Same Island, Half the Gravity, 2,000 Years Later
    *La misma isla, la mitad de gravedad, 2.000 años después*
-3. I Rewound an Island and Changed One Rule
+2. I Rewound an Island and Changed One Rule
    *Rebobiné una isla y cambié una sola regla*
 
 ## Descripción
